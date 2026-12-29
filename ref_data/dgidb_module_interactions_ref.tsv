@@ -1,0 +1,7 @@
+gene	drug	approved	types	comp	clinical_regulatory_status
+RPS6KB1	SORAFENIB	TRUE	""	mTORC1_Axis	FDA_Approved_MultiKinase_Inhibitor
+RPS6KB1	SIROLIMUS	TRUE	""	mTORC1_Axis	FDA_Approved_mTORC1_Inhibitor
+RPTOR	EVEROLIMUS	TRUE	""	mTORC1_Axis	FDA_Approved_mTORC1_Inhibitor
+RPTOR	SIROLIMUS	TRUE	inhibitor	mTORC1_Axis	FDA_Approved_mTORC1_Inhibitor
+RPTOR	TEMSIROLIMUS	TRUE	inhibitor	mTORC1_Axis	FDA_Approved_mTORC1_Inhibitor
+RPTOR	SAPANISERTIB	TRUE	inhibitor	mTORC1_Axis	Investigational_PhaseII_Dual_mTORC1_2_Inhibitor_DGIdbFlagged

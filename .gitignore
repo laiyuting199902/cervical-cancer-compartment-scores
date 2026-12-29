@@ -1,0 +1,32 @@
+# Local input snapshots and derived data
+/data_downloads/
+/inputs/
+/results/
+/figures/
+/submission_Human_Genomics/
+/audit_reports/
+/logs/
+/cache/
+/independent_validation/*
+!/independent_validation/*.R
+/ref_data/frozen_p2_assets/
+*.rds
+*.RData
+*.rda
+*.zip
+*.gz
+*.log
+*.xlsx
+*.docx
+# Local settings
+.env
+.env.*
+.Rhistory
+.Rprofile
+.Renviron
+.Rproj.user/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
